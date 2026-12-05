@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-05T22:06:01.578981+09:00",
-  "updatedLabel": "2026-12-05 22:06:01 KST",
+  "updatedAt": "2026-12-06T06:25:51.753822+09:00",
+  "updatedLabel": "2026-12-06 06:25:51 KST",
   "groups": [
     "국내 지수",
     "해외 지수",
@@ -2715,7 +2715,7 @@
       ],
       "marketState": "UNKNOWN",
       "marketTime": "2026-12-05 12:30 KST",
-      "marketTimestamp": 1796441437
+      "marketTimestamp": 1796441430
     },
     {
       "id": "us10y",
@@ -4733,10 +4733,10 @@
       "group": "거시 자산",
       "kind": "crypto",
       "decimals": 0,
-      "price": 41396.22,
+      "price": 43514.7,
       "previousClose": 45419.41,
-      "change": -4023.19,
-      "changePercent": -8.8579,
+      "change": -1904.71,
+      "changePercent": -4.1936,
       "tone": "down",
       "direction": "하락",
       "series": [
@@ -5369,13 +5369,413 @@
           41420.441406
         ],
         [
-          1796475956000,
-          41396.21875
+          1796475900000,
+          41154.308594
+        ],
+        [
+          1796476200000,
+          41629.171875
+        ],
+        [
+          1796476500000,
+          41472.890625
+        ],
+        [
+          1796476800000,
+          41659.199219
+        ],
+        [
+          1796477100000,
+          41880.28125
+        ],
+        [
+          1796477400000,
+          41520.988281
+        ],
+        [
+          1796477700000,
+          41908.269531
+        ],
+        [
+          1796478000000,
+          42261.699219
+        ],
+        [
+          1796478300000,
+          42032.199219
+        ],
+        [
+          1796478600000,
+          42081.308594
+        ],
+        [
+          1796478900000,
+          42218.789062
+        ],
+        [
+          1796479200000,
+          42425.011719
+        ],
+        [
+          1796479500000,
+          42936.390625
+        ],
+        [
+          1796479800000,
+          43037.960938
+        ],
+        [
+          1796480100000,
+          43358.679688
+        ],
+        [
+          1796480400000,
+          43615.160156
+        ],
+        [
+          1796480700000,
+          43504.671875
+        ],
+        [
+          1796481000000,
+          43213.890625
+        ],
+        [
+          1796481300000,
+          42853.191406
+        ],
+        [
+          1796481600000,
+          42927.398438
+        ],
+        [
+          1796481900000,
+          42948.738281
+        ],
+        [
+          1796482200000,
+          42822.550781
+        ],
+        [
+          1796482500000,
+          42882.839844
+        ],
+        [
+          1796482800000,
+          42698.210938
+        ],
+        [
+          1796483100000,
+          42591.199219
+        ],
+        [
+          1796483400000,
+          42342.648438
+        ],
+        [
+          1796483700000,
+          42754.351562
+        ],
+        [
+          1796484000000,
+          42715.898438
+        ],
+        [
+          1796484300000,
+          42904.839844
+        ],
+        [
+          1796484600000,
+          42643.351562
+        ],
+        [
+          1796484900000,
+          42431.191406
+        ],
+        [
+          1796485200000,
+          42749.699219
+        ],
+        [
+          1796485500000,
+          42386.808594
+        ],
+        [
+          1796485800000,
+          42093.140625
+        ],
+        [
+          1796486100000,
+          42217.429688
+        ],
+        [
+          1796486400000,
+          42153.941406
+        ],
+        [
+          1796486700000,
+          42177.640625
+        ],
+        [
+          1796487000000,
+          42219.011719
+        ],
+        [
+          1796487300000,
+          42390.589844
+        ],
+        [
+          1796487600000,
+          42506.339844
+        ],
+        [
+          1796487900000,
+          42370.011719
+        ],
+        [
+          1796488200000,
+          42318.308594
+        ],
+        [
+          1796488500000,
+          42645.808594
+        ],
+        [
+          1796488800000,
+          42757.78125
+        ],
+        [
+          1796489100000,
+          42842.660156
+        ],
+        [
+          1796489400000,
+          42861.128906
+        ],
+        [
+          1796489700000,
+          43300.5
+        ],
+        [
+          1796490000000,
+          43219.5
+        ],
+        [
+          1796490300000,
+          43075.289062
+        ],
+        [
+          1796490600000,
+          43030.609375
+        ],
+        [
+          1796490900000,
+          43295.289062
+        ],
+        [
+          1796491200000,
+          44601.839844
+        ],
+        [
+          1796491500000,
+          44329.800781
+        ],
+        [
+          1796491800000,
+          44164.390625
+        ],
+        [
+          1796492100000,
+          44390.660156
+        ],
+        [
+          1796492400000,
+          44684.070312
+        ],
+        [
+          1796492700000,
+          44557.878906
+        ],
+        [
+          1796493000000,
+          44454.640625
+        ],
+        [
+          1796493300000,
+          44341.210938
+        ],
+        [
+          1796493600000,
+          44181.601562
+        ],
+        [
+          1796493900000,
+          44293.351562
+        ],
+        [
+          1796494200000,
+          44263.0
+        ],
+        [
+          1796494500000,
+          43911.679688
+        ],
+        [
+          1796494800000,
+          43942.050781
+        ],
+        [
+          1796495100000,
+          43970.710938
+        ],
+        [
+          1796495400000,
+          43509.308594
+        ],
+        [
+          1796495700000,
+          43387.191406
+        ],
+        [
+          1796496000000,
+          43373.738281
+        ],
+        [
+          1796496300000,
+          43502.078125
+        ],
+        [
+          1796496600000,
+          43549.960938
+        ],
+        [
+          1796496900000,
+          43520.339844
+        ],
+        [
+          1796497200000,
+          43389.160156
+        ],
+        [
+          1796497500000,
+          43331.390625
+        ],
+        [
+          1796497800000,
+          43347.800781
+        ],
+        [
+          1796498100000,
+          43128.988281
+        ],
+        [
+          1796498400000,
+          43062.800781
+        ],
+        [
+          1796498700000,
+          43173.371094
+        ],
+        [
+          1796499000000,
+          43098.941406
+        ],
+        [
+          1796499300000,
+          43073.398438
+        ],
+        [
+          1796499600000,
+          42860.300781
+        ],
+        [
+          1796499900000,
+          42788.46875
+        ],
+        [
+          1796500200000,
+          42906.800781
+        ],
+        [
+          1796500500000,
+          43148.128906
+        ],
+        [
+          1796500800000,
+          43279.78125
+        ],
+        [
+          1796501100000,
+          43418.21875
+        ],
+        [
+          1796501400000,
+          43233.820312
+        ],
+        [
+          1796501700000,
+          43378.570312
+        ],
+        [
+          1796502000000,
+          43338.648438
+        ],
+        [
+          1796502300000,
+          43224.511719
+        ],
+        [
+          1796502600000,
+          43196.640625
+        ],
+        [
+          1796502900000,
+          43295.519531
+        ],
+        [
+          1796503200000,
+          43150.429688
+        ],
+        [
+          1796503500000,
+          43177.078125
+        ],
+        [
+          1796503800000,
+          43172.011719
+        ],
+        [
+          1796504100000,
+          43165.46875
+        ],
+        [
+          1796504400000,
+          43340.28125
+        ],
+        [
+          1796504700000,
+          43235.871094
+        ],
+        [
+          1796505000000,
+          43357.550781
+        ],
+        [
+          1796505300000,
+          43359.101562
+        ],
+        [
+          1796505600000,
+          43544.320312
+        ],
+        [
+          1796505935000,
+          43514.699219
         ]
       ],
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-05 22:05 KST",
-      "marketTimestamp": 1796475956
+      "marketTime": "2026-12-06 06:25 KST",
+      "marketTimestamp": 1796505935
     }
   ],
   "mainCharts": [
@@ -6672,56 +7072,7 @@
       "marketTimestamp": 1796422559
     }
   ],
-  "headlines": [
-    {
-      "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래",
-      "source": "조선일보",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 05:54:00 GMT"
-    },
-    {
-      "title": "美 증시, 하루 23시간 거래 시대 열린다…7일부터 한국 낮에도 매매",
-      "source": "https://www.moneystorm.kr/",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qUHFXYmVmRktwUzB0Sy16UUlybnlhUl9YanZrQXpUZXpmc29OZHFwbzBkOTNsOHFsOFdsYnYtMzBtSGJUdXk0MnNGYTRIejdnSW1BNGFnUUNCRTZ1bWUxRHJJMWNPSnRkWXc?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 09:03:58 GMT"
-    },
-    {
-      "title": "“밤잠 설치던 서학개미 희소식”…한국서도 美증시 낮 11시 매매 가능",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1xczZlRV9XYjIzUHNsWE5welh2S090aVhoQmFIVlltTTlqeHRQazlnYkJTSWVDcVZfZy0yRjlnM1pLVnRxdGxSRm8xUFI0aWxoUEE?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 02:30:56 GMT"
-    },
-    {
-      "title": "미 증시, 6일부터 야간거래…한국서도 오전 11시부터 거래 가능",
-      "source": "연합뉴스TV",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE04NjQwbVVuNTdMRWFmX3Ayc3Vkc0JoaWQ0MHNNTjk1NEVZblh1a3RaXzhpaEFoWk81c2JibFdDRS15ZXhHSGdzLTFzZzJBdWI0b0VWa1hQYlNCTDdfMno0enRiMUZld0U?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 04:51:00 GMT"
-    },
-    {
-      "title": "“코스피 5% 폭락했는데”…美 증시 ‘24시간 거래’의 공습 [머니+]",
-      "source": "에너지경제신문",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xQkhnalNyUkV0OWZGdlpDanFxc2VLMkQ0bjFTeDI1Vy1aUzFGblVGcFZCd0drRGlfb1FUQmQwXzBvb09tT2lYNEdjTV9HQnBSRC1feWtDbGRSUjg?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 03:21:26 GMT"
-    },
-    {
-      "title": "美증시, 6일부터 야간거래 도입…하루 23시간 거래",
-      "source": "연합뉴스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXadIBYEFVX3lxTE12OW1sQmZCT0plRzFfUFU1NWRqanlVWnVHTFk4RDFfU2w0RVZ2bU5ISktKY29Oano5dGNlbWx2c2hsc29SSG10c3kxR1J5Qm9ERGpqQjFtSzYzRFo5TXBXaQ?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 01:43:43 GMT"
-    },
-    {
-      "title": "\"코스피 상승은 일시적 반등…내년 상반기 증시 다시 조정받을 수도\"",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVQTBWNmo4Vy1fRVBwdXlUTGRORjU1TXd5LUpQYzJFYnp3eDVYcnctVGJuVTNnS0tSZzR1VnlWV2ZOODQwc2dBSXVGVnJqRFo3RjhtaUtsNUd3WUhFdHAyLdIBeEFVX3lxTE55THNlSktSdEcwTmVZblA4YWR3Skt5MnJUSktFal9ZUkpUdDdjc0tOamk2YkVfMTBFb2k4YVlfWmhCbWpselc4LUxPaFQ4RVBjUkhEbjhFMFh2S2pLZmFuNzZ4WHBaanI0NDhOWW8wUnp5YURUNzI4NA?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 12:31:00 GMT"
-    },
-    {
-      "title": "美 증시, 하루 23시간 거래 시대 열린다…나스닥 등 5개 거래소 참여",
-      "source": "서울경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNWstQWRXdVlwWVdYY0QtYUhuX0wtOHhGalhjZjNBS0lJY1pCeXZOSGdKcXl2S3lJc29XTlNBcFNPT2NnUmJZeThBV2tNdGZoWVJwaGM1bzdGd25RTWVTOThXS0w?oc=5",
-      "publishedAt": "Sat, 05 Dec 2026 02:22:58 GMT"
-    }
-  ],
+  "headlines": [],
   "summary": {
     "signal": {
       "label": "Defensive",
@@ -6759,11 +7110,6 @@
     ],
     "laggards": [
       {
-        "label": "Bitcoin",
-        "changePercent": -8.8579,
-        "direction": "하락"
-      },
-      {
         "label": "KOSDAQ",
         "changePercent": -5.917,
         "direction": "하락"
@@ -6772,8 +7118,15 @@
         "label": "KOSPI",
         "changePercent": -5.0146,
         "direction": "하락"
+      },
+      {
+        "label": "Bitcoin",
+        "changePercent": -4.1936,
+        "direction": "하락"
       }
     ]
   },
-  "errors": []
+  "errors": [
+    "뉴스: HTTP Error 503: Service Unavailable"
+  ]
 }
