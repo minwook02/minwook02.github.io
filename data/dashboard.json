@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T09:19:48.838605+09:00",
-  "updatedLabel": "2026-12-19 09:19:48 KST",
+  "updatedAt": "2026-12-19T14:37:44.709452+09:00",
+  "updatedLabel": "2026-12-19 14:37:44 KST",
   "groups": [
     "국내 지수",
     "해외 지수",
@@ -1307,9 +1307,9 @@
       "kind": "equity",
       "decimals": 2,
       "price": 49574.63,
-      "previousClose": 48973.79,
-      "change": 600.84,
-      "changePercent": 1.2269,
+      "previousClose": 48973.8,
+      "change": 600.83,
+      "changePercent": 1.2268,
       "tone": "up",
       "direction": "상승",
       "series": [
@@ -1641,10 +1641,10 @@
       "group": "거시 자산",
       "kind": "fx",
       "decimals": 2,
-      "price": 1344.02,
+      "price": 1347.0,
       "previousClose": 1339.86,
-      "change": 4.16,
-      "changePercent": 0.3105,
+      "change": 7.14,
+      "changePercent": 0.5329,
       "tone": "up",
       "direction": "상승",
       "series": [
@@ -2738,8 +2738,8 @@
         ]
       ],
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-19 08:49 KST",
-      "marketTimestamp": 1797637784
+      "marketTime": "2026-12-19 12:30 KST",
+      "marketTimestamp": 1797651055
     },
     {
       "id": "us10y",
@@ -3087,12 +3087,12 @@
       "group": "거시 자산",
       "kind": "commodity",
       "decimals": 2,
-      "price": 81.05,
+      "price": 80.69,
       "previousClose": 80.91,
-      "change": 0.14,
-      "changePercent": 0.173,
-      "tone": "up",
-      "direction": "상승",
+      "change": -0.22,
+      "changePercent": -0.2719,
+      "tone": "down",
+      "direction": "하락",
       "series": [
         [
           1797570000000,
@@ -3909,10 +3909,6 @@
         [
           1797630900000,
           81.050003
-        ],
-        [
-          1797631193000,
-          81.050003
         ]
       ],
       "marketState": "UNKNOWN",
@@ -3926,10 +3922,10 @@
       "group": "거시 자산",
       "kind": "commodity",
       "decimals": 2,
-      "price": 3675.1,
+      "price": 3677.9,
       "previousClose": 3734.6,
-      "change": -59.5,
-      "changePercent": -1.5932,
+      "change": -56.7,
+      "changePercent": -1.5182,
       "tone": "down",
       "direction": "하락",
       "series": [
@@ -4748,10 +4744,6 @@
         [
           1797630900000,
           3675.100098
-        ],
-        [
-          1797631196000,
-          3675.100098
         ]
       ],
       "marketState": "UNKNOWN",
@@ -4765,12 +4757,12 @@
       "group": "거시 자산",
       "kind": "crypto",
       "decimals": 0,
-      "price": 45732.41,
+      "price": 46951.71,
       "previousClose": 45702.73,
-      "change": 29.68,
-      "changePercent": 0.0649,
-      "tone": "flat",
-      "direction": "보합",
+      "change": 1248.98,
+      "changePercent": 2.7328,
+      "tone": "up",
+      "direction": "상승",
       "series": [
         [
           1797638400000,
@@ -4786,16 +4778,272 @@
         ],
         [
           1797639300000,
-          45754.871094
+          45743.898438
         ],
         [
-          1797639584000,
-          45732.410156
+          1797639600000,
+          45702.570312
+        ],
+        [
+          1797639900000,
+          45733.039062
+        ],
+        [
+          1797640200000,
+          46237.828125
+        ],
+        [
+          1797640500000,
+          46139.769531
+        ],
+        [
+          1797640800000,
+          46186.210938
+        ],
+        [
+          1797641100000,
+          46061.390625
+        ],
+        [
+          1797641400000,
+          46153.730469
+        ],
+        [
+          1797641700000,
+          46215.679688
+        ],
+        [
+          1797642000000,
+          46265.730469
+        ],
+        [
+          1797642300000,
+          46314.78125
+        ],
+        [
+          1797642600000,
+          46269.441406
+        ],
+        [
+          1797642900000,
+          46262.539062
+        ],
+        [
+          1797643200000,
+          46280.308594
+        ],
+        [
+          1797643500000,
+          46725.878906
+        ],
+        [
+          1797643800000,
+          46717.300781
+        ],
+        [
+          1797644100000,
+          46997.320312
+        ],
+        [
+          1797644400000,
+          47096.480469
+        ],
+        [
+          1797644700000,
+          46914.199219
+        ],
+        [
+          1797645000000,
+          46990.859375
+        ],
+        [
+          1797645300000,
+          46975.339844
+        ],
+        [
+          1797645600000,
+          46991.710938
+        ],
+        [
+          1797645900000,
+          47007.058594
+        ],
+        [
+          1797646200000,
+          47143.179688
+        ],
+        [
+          1797646500000,
+          46980.46875
+        ],
+        [
+          1797646800000,
+          46982.808594
+        ],
+        [
+          1797647100000,
+          46895.910156
+        ],
+        [
+          1797647400000,
+          46889.21875
+        ],
+        [
+          1797647700000,
+          46910.460938
+        ],
+        [
+          1797648000000,
+          46882.019531
+        ],
+        [
+          1797648300000,
+          46772.230469
+        ],
+        [
+          1797648600000,
+          46710.820312
+        ],
+        [
+          1797648900000,
+          46730.171875
+        ],
+        [
+          1797649200000,
+          46627.558594
+        ],
+        [
+          1797649500000,
+          46754.160156
+        ],
+        [
+          1797649800000,
+          46723.460938
+        ],
+        [
+          1797650100000,
+          46770.160156
+        ],
+        [
+          1797650400000,
+          46777.859375
+        ],
+        [
+          1797650700000,
+          46843.328125
+        ],
+        [
+          1797651000000,
+          46879.949219
+        ],
+        [
+          1797651300000,
+          46846.75
+        ],
+        [
+          1797651600000,
+          46894.859375
+        ],
+        [
+          1797651900000,
+          46866.511719
+        ],
+        [
+          1797652200000,
+          46890.601562
+        ],
+        [
+          1797652500000,
+          46896.261719
+        ],
+        [
+          1797652800000,
+          46961.371094
+        ],
+        [
+          1797653100000,
+          46941.300781
+        ],
+        [
+          1797653400000,
+          46979.980469
+        ],
+        [
+          1797653700000,
+          47006.128906
+        ],
+        [
+          1797654000000,
+          46926.210938
+        ],
+        [
+          1797654300000,
+          46935.511719
+        ],
+        [
+          1797654600000,
+          46953.140625
+        ],
+        [
+          1797654900000,
+          46943.019531
+        ],
+        [
+          1797655200000,
+          46890.71875
+        ],
+        [
+          1797655500000,
+          46904.769531
+        ],
+        [
+          1797655800000,
+          46854.488281
+        ],
+        [
+          1797656100000,
+          46867.511719
+        ],
+        [
+          1797656400000,
+          46859.328125
+        ],
+        [
+          1797656700000,
+          46873.441406
+        ],
+        [
+          1797657000000,
+          46849.058594
+        ],
+        [
+          1797657300000,
+          46912.140625
+        ],
+        [
+          1797657600000,
+          46941.011719
+        ],
+        [
+          1797657900000,
+          46931.929688
+        ],
+        [
+          1797658200000,
+          46982.078125
+        ],
+        [
+          1797658500000,
+          46946.511719
+        ],
+        [
+          1797658659000,
+          46951.710938
         ]
       ],
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-19 09:19 KST",
-      "marketTimestamp": 1797639584
+      "marketTime": "2026-12-19 14:37 KST",
+      "marketTimestamp": 1797658659
     }
   ],
   "mainCharts": [
@@ -6094,10 +6342,10 @@
   ],
   "headlines": [
     {
-      "title": "출발증시 1부",
-      "source": "한국경제TV",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzhGM0hZUm9Jdk1kaVZpZGhlQi1MbUtTWkxYNEFvRUN1RVFTZWNtMFUzYlUxR3NEa0RKUlB1VUgzaUFXXzM0aWlXNDlUZzllU0JvYUVJX3RDXzZjT0ZObmhyeVBOanlSaEE3MVNncnpJeG9sYV9ZOUF0MlBRQjJHVWpOVExQNVN0RDhsWmRNMzQyWTQ4NUdYRHJtOGxNb0NNb0dR?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 11:00:48 GMT"
+      "title": "SK하이닉스 ADR, 132.26달러 하락 마감…한국과 미국 증시 가격 격차 주목",
+      "source": "제민일보",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqRXhKQklodE9XZGhZNGljS1JlZTVCZFRXZVdoekxTc2NManlrX2JCMVE5YjNoZElhWmxZZnhOVDdGMlJZVllQVWZWY2ZGdDVfQ2RjOUhZVHlXckx2enNwVE1PcUdZZzg?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 04:05:56 GMT"
     },
     {
       "title": "뉴욕증시 사흘 연속 상승…기술주 반등에 나스닥 1.9%↑[뉴욕증시 브리핑]",
@@ -6106,40 +6354,40 @@
       "publishedAt": "Fri, 18 Dec 2026 23:05:04 GMT"
     },
     {
-      "title": "[증시분석] 미국 나스닥 4.1% 급등에도 코스피 하락…한국 증시는 왜 힘을 못 쓰나",
-      "source": "강릉뉴스",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yemdSc1NWbkNtNFk1dThrcHNaUTI2RXlQNVVvZ2ZVUlJUYnppVnVaUlJ4WG9MT2ZkZjBpejdmbGxvVjhlcEV0aGloVFFGcnBuNXdUYV94NWtWaDdHMHN4T0FXSExTV1JKalBwOHZMMA?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 08:19:55 GMT"
-    },
-    {
-      "title": "투자자 기대 큰 탓?…미국엔 반도체 훈풍, 코스피만 ‘마이크론’ 역풍",
-      "source": "한겨레",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nT3BVdnI2VURvendNMXNON1lEY1hQME9KZ1FpSnNlX0dnRnlWNXljZ2F1bEhIelFPNnJmOUh4WVJfOEVGWWZwTHBEeENCckJFb3ZfdW02S1lYT1JoODlfX2RVbjVFbWc?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 10:54:00 GMT"
-    },
-    {
-      "title": "[주간증시] 크리스마스 앞둔 연말증시…국장에도 '산타'가 찾아올까",
-      "source": "오늘경제",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9hVkYwUEYydHRsd3pmZUFCTVNMUS0xUl9TUmZZNTRDbjUxaDFWQXk5QVE5NzdoNmJ1Tk1fNXJIb29UYnJ5dlk5RXhmZFBVcVNNZ2s1SkF6a0trbktVN2tTZVpfVUdoNXUxQ3Nzc1BCcFZlUzQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 22:00:00 GMT"
-    },
-    {
-      "title": "\"증시 변동성 피하자\"…채권 36조·외화로 대이동[피난처 찾은 개미들①]",
-      "source": "뉴시스",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16Nk83MEN5OTd4eXJIQXVlNTJsa05YSTFVdDZQel9WZVhnRzd4STJRSlZybFhBYTl1OHVKWXJzMGlhS2plSTMya0VBLVpfMkk1SnJkc0hzRlZGWDFocGVwaNIBeEFVX3lxTFBIbndSWExyQWY1VzVkeFFfV2Y5UzdGUXo0RTRqLV9xSkFuTkhQUjUyaHFZbEtYNXpZcWlnQVZwQ2xWM3VtZklLVE1HY1ZBU2hMdWhVZnhrS25QenFERXh3em5hNTFuMWt2VXdhQWUtbE0tZHV1WnktYQ?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 23:00:00 GMT"
-    },
-    {
-      "title": "2027년 1월 증시 전망, 코스피 5000선과 5300선 사이에서 주목할 변수",
-      "source": "미디어원",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUVV9jZnVEdi1CdUlXRTNNdUl5ekVlZlVTUW5udkV0ai1rOS11ejhqODRVOWxRWDNUOHZwLWhvdjJ5SmgxWll2dkdhNUd3NFRZQUF3WFkzRWRWSEFwNEdReUlvdGs0Z3dMd0VkQlExYVo?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 13:03:29 GMT"
-    },
-    {
-      "title": "코스피 미 증시 훈풍에도 5150선 약보합 마감…외국인 11거래일 연속 순매도",
+      "title": "“증시 반등땐 다시 반도체?”…반토막 난 삼전닉스 노리는 개미들, 이게 맞나?",
       "source": "전자신문",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sR3JJclJjRHhZSDEtVTFqb1JIbVhraXctRjBBUkNhZ1FpNTFJcXQzVGpoOUdZWlZCSzhQZnp6Uldsc2phRjNGZ0o4TlV6dw?oc=5",
-      "publishedAt": "Fri, 18 Dec 2026 07:00:36 GMT"
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5BQUc4SWZHZE1QRUpXYVJTalp6dHI2bW8zSVE1QkJUWFltNDVqOEdHWlk4MEV6SEl0MDVpb1cyOTVsOFF6SVZoYktLUzV0QQ?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 02:40:00 GMT"
+    },
+    {
+      "title": "산타 랠리 불투명···K증시 수급 회복 관건 ‘금리·환원·제도’",
+      "source": "시사저널e",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JLXRhMGJoSlQyeUF4dlBZeW15OGNkU1kzMXpIaHNHbG02Z2VIUTUxLVd6U2FSRzFlbHQ0QmlRTjZ4cnpsY2ZmNWpzNE1HQmlZNzRIdW9CaXBoZ1RRYk5EY0NOZnFVX21PZVpFWFY2WlppZ9IBdkFVX3lxTE51eEFGNGNZZy1SeVkybkFDTE1qSFhwNFNVS3VIRGd4TGk5TzFPYUcxNy1GZzRJM25jcUtIQTZGX09TQVEtRFBZUnZ5YVExeDY0UmUxaWNQRVBnNVZ2MUJwd2RBdk5aUTBDWS05YkExY2h1N21rdWc?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 22:10:00 GMT"
+    },
+    {
+      "title": "출발증시 1부",
+      "source": "한국경제TV",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdzhGM0hZUm9Jdk1kaVZpZGhlQi1MbUtTWkxYNEFvRUN1RVFTZWNtMFUzYlUxR3NEa0RKUlB1VUgzaUFXXzM0aWlXNDlUZzllU0JvYUVJX3RDXzZjT0ZObmhyeVBOanlSaEE3MVNncnpJeG9sYV9ZOUF0MlBRQjJHVWpOVExQNVN0RDhsWmRNMzQyWTQ4NUdYRHJtOGxNb0NNb0dR?oc=5",
+      "publishedAt": "Fri, 18 Dec 2026 11:00:48 GMT"
+    },
+    {
+      "title": "[2026 증시 실록] 3월호 국내편 | 하루 12% 폭락·이튿날 9% 반등…중동 충격에 멈춰선 코스피",
+      "source": "https://www.theconnectmoney.com/",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE51OFJUSVpYZlN1X2ppMW5vdlVIbEpwanFHQzZrWGZPdWJ4MDdyTW0yT3IySVNfMFhCWk1aNklMTzY5ZXFLTUVnNXUwTEU1Y3U2RmxzYmlXNjB6b1dmYUdaYQ?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 05:15:00 GMT"
+    },
+    {
+      "title": "日 금리 31년 만 최고에도 증시 견조…NISA·기업 개혁이 상승 동력",
+      "source": "조세일보",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LVHRUbU1HWE5Na1VqMndzSkNkUmJJM3hld2hCcGQ3cElTdVVWNUVEVmM1WWJETW92ZXpNMHFHMkw2S1dxSUNpM1p5SVQ5MmRSUnkwRjVoWGVXYUszdHZJ?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 02:04:29 GMT"
+    },
+    {
+      "title": "미국 증시 반등, 마이크론 급락과 성탄절 증시 전망 12월 19일",
+      "source": "미디어원",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFFRTGoweENuYmhtQWdUOThGdFpXRW9CcEJNSUZ5YlVPbEVLZmRPS1lGOU1fS0JZMXFyRzRDYTE0UFdVY2dESW9xcXRacGZ5SHNYNTZZNnFtSHoxSWZZQ1pKVUk3YmNxR05mNGlYY0tZdGxpS3FGSTBHdnhPb0xNOG1yaFFMdzN6R2RkOGNKQQ?oc=5",
+      "publishedAt": "Sat, 19 Dec 2026 03:19:45 GMT"
     }
   ],
   "summary": {
@@ -6151,16 +6399,21 @@
     "overview": [
       "국내장은 KOSPI 보합, KOSDAQ 상승 흐름입니다.",
       "해외는 S&P 500 +1.46%, NASDAQ +1.92%로 확인됩니다.",
-      "매크로 변수는 USD/KRW +0.31%, 미 10년물 +0.16%입니다."
+      "매크로 변수는 USD/KRW +0.53%, 미 10년물 +0.16%입니다."
     ],
     "checkpoints": [
       "KOSPI -0.06% 보합",
       "KOSDAQ +1.97% 상승",
       "미국 증시 상승 / 나스닥 +1.92%",
-      "원달러 +0.31% (+4.16)",
+      "원달러 +0.53% (+7.14)",
       "미 10년물 +0.008p (+0.16%)"
     ],
     "leaders": [
+      {
+        "label": "Bitcoin",
+        "changePercent": 2.7328,
+        "direction": "상승"
+      },
       {
         "label": "KOSDAQ",
         "changePercent": 1.9658,
@@ -6170,27 +6423,22 @@
         "label": "NASDAQ",
         "changePercent": 1.9165,
         "direction": "상승"
-      },
-      {
-        "label": "S&P 500",
-        "changePercent": 1.4553,
-        "direction": "상승"
       }
     ],
     "laggards": [
       {
         "label": "Gold",
-        "changePercent": -1.5932,
+        "changePercent": -1.5182,
+        "direction": "하락"
+      },
+      {
+        "label": "WTI",
+        "changePercent": -0.2719,
         "direction": "하락"
       },
       {
         "label": "KOSPI",
         "changePercent": -0.0617,
-        "direction": "보합"
-      },
-      {
-        "label": "Bitcoin",
-        "changePercent": 0.0649,
         "direction": "보합"
       }
     ]
