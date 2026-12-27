@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T18:57:16.927812+09:00",
-  "updatedLabel": "2026-12-27 18:57:16 KST",
+  "updatedAt": "2026-12-28T01:53:01.073270+09:00",
+  "updatedLabel": "2026-12-28 01:53:01 KST",
   "groups": [
     "국내 지수",
     "해외 지수",
@@ -828,9 +828,9 @@
       "kind": "equity",
       "decimals": 2,
       "price": 25187.15,
-      "previousClose": 25028.963,
-      "change": 158.187,
-      "changePercent": 0.632,
+      "previousClose": 25029.0,
+      "change": 158.15,
+      "changePercent": 0.6319,
       "tone": "up",
       "direction": "상승",
       "series": [
@@ -1535,15 +1535,11 @@
         [
           1798235700000,
           1332.780029
-        ],
-        [
-          1798243140000,
-          1332.780029
         ]
       ],
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-26 13:31 KST",
-      "marketTimestamp": 1798259478
+      "marketTime": "2026-12-28 01:12 KST",
+      "marketTimestamp": 1798387973
     },
     {
       "id": "us10y",
@@ -1779,10 +1775,10 @@
       "group": "거시 자산",
       "kind": "crypto",
       "decimals": 0,
-      "price": 49655.73,
+      "price": 49867.22,
       "previousClose": 49297.465,
-      "change": 358.265,
-      "changePercent": 0.7267,
+      "change": 569.755,
+      "changePercent": 1.1557,
       "tone": "up",
       "direction": "상승",
       "series": [
@@ -2264,16 +2260,348 @@
         ],
         [
           1798365300000,
-          49663.140625
+          49639.121094
         ],
         [
-          1798365434000,
-          49655.730469
+          1798365600000,
+          49657.101562
+        ],
+        [
+          1798365900000,
+          49631.640625
+        ],
+        [
+          1798366200000,
+          49672.148438
+        ],
+        [
+          1798366500000,
+          49735.738281
+        ],
+        [
+          1798366800000,
+          49726.398438
+        ],
+        [
+          1798367100000,
+          49791.980469
+        ],
+        [
+          1798367400000,
+          49765.828125
+        ],
+        [
+          1798367700000,
+          49754.429688
+        ],
+        [
+          1798368000000,
+          49749.871094
+        ],
+        [
+          1798368300000,
+          49694.960938
+        ],
+        [
+          1798368600000,
+          49733.300781
+        ],
+        [
+          1798368900000,
+          49758.980469
+        ],
+        [
+          1798369200000,
+          49860.910156
+        ],
+        [
+          1798369500000,
+          49796.671875
+        ],
+        [
+          1798369800000,
+          49740.410156
+        ],
+        [
+          1798370100000,
+          49718.339844
+        ],
+        [
+          1798370400000,
+          49701.679688
+        ],
+        [
+          1798370700000,
+          49716.261719
+        ],
+        [
+          1798371000000,
+          49731.421875
+        ],
+        [
+          1798371300000,
+          49757.371094
+        ],
+        [
+          1798371600000,
+          49815.871094
+        ],
+        [
+          1798371900000,
+          49892.519531
+        ],
+        [
+          1798372200000,
+          50034.269531
+        ],
+        [
+          1798372500000,
+          49979.898438
+        ],
+        [
+          1798372800000,
+          49905.609375
+        ],
+        [
+          1798373100000,
+          49926.25
+        ],
+        [
+          1798373400000,
+          49901.910156
+        ],
+        [
+          1798373700000,
+          49820.101562
+        ],
+        [
+          1798374000000,
+          49820.269531
+        ],
+        [
+          1798374300000,
+          49697.550781
+        ],
+        [
+          1798374600000,
+          49738.828125
+        ],
+        [
+          1798374900000,
+          49763.820312
+        ],
+        [
+          1798375200000,
+          49816.179688
+        ],
+        [
+          1798375500000,
+          49799.878906
+        ],
+        [
+          1798375800000,
+          49813.988281
+        ],
+        [
+          1798376100000,
+          49766.859375
+        ],
+        [
+          1798376400000,
+          49762.929688
+        ],
+        [
+          1798376700000,
+          49814.730469
+        ],
+        [
+          1798377000000,
+          49819.179688
+        ],
+        [
+          1798377300000,
+          49793.28125
+        ],
+        [
+          1798377600000,
+          49853.980469
+        ],
+        [
+          1798377900000,
+          49796.949219
+        ],
+        [
+          1798378200000,
+          49534.28125
+        ],
+        [
+          1798378500000,
+          49399.570312
+        ],
+        [
+          1798378800000,
+          49432.039062
+        ],
+        [
+          1798379100000,
+          49433.710938
+        ],
+        [
+          1798379400000,
+          49520.71875
+        ],
+        [
+          1798379700000,
+          49568.828125
+        ],
+        [
+          1798380000000,
+          49671.261719
+        ],
+        [
+          1798380300000,
+          49691.171875
+        ],
+        [
+          1798380600000,
+          49794.910156
+        ],
+        [
+          1798380900000,
+          49726.820312
+        ],
+        [
+          1798381200000,
+          49709.261719
+        ],
+        [
+          1798381500000,
+          49739.410156
+        ],
+        [
+          1798381800000,
+          49776.769531
+        ],
+        [
+          1798382100000,
+          50009.921875
+        ],
+        [
+          1798382400000,
+          49876.308594
+        ],
+        [
+          1798382700000,
+          49923.421875
+        ],
+        [
+          1798383000000,
+          49894.019531
+        ],
+        [
+          1798383300000,
+          49814.660156
+        ],
+        [
+          1798383600000,
+          49787.828125
+        ],
+        [
+          1798383900000,
+          49784.011719
+        ],
+        [
+          1798384200000,
+          49812.378906
+        ],
+        [
+          1798384500000,
+          49851.660156
+        ],
+        [
+          1798384800000,
+          49900.480469
+        ],
+        [
+          1798385100000,
+          49928.351562
+        ],
+        [
+          1798385400000,
+          49938.089844
+        ],
+        [
+          1798385700000,
+          49853.46875
+        ],
+        [
+          1798386000000,
+          49868.929688
+        ],
+        [
+          1798386300000,
+          49904.261719
+        ],
+        [
+          1798386600000,
+          49884.121094
+        ],
+        [
+          1798386900000,
+          49909.828125
+        ],
+        [
+          1798387200000,
+          49986.039062
+        ],
+        [
+          1798387500000,
+          49930.570312
+        ],
+        [
+          1798387800000,
+          49971.449219
+        ],
+        [
+          1798388100000,
+          49881.210938
+        ],
+        [
+          1798388400000,
+          49891.261719
+        ],
+        [
+          1798388700000,
+          49818.761719
+        ],
+        [
+          1798389000000,
+          49844.03125
+        ],
+        [
+          1798389300000,
+          49846.890625
+        ],
+        [
+          1798389600000,
+          49897.410156
+        ],
+        [
+          1798389900000,
+          49854.019531
+        ],
+        [
+          1798390200000,
+          49865.738281
+        ],
+        [
+          1798390378000,
+          49867.21875
         ]
       ],
       "marketState": "UNKNOWN",
-      "marketTime": "2026-12-27 18:57 KST",
-      "marketTimestamp": 1798365434
+      "marketTime": "2026-12-28 01:52 KST",
+      "marketTimestamp": 1798390378
     }
   ],
   "mainCharts": [
@@ -3098,9 +3426,9 @@
       "kind": "equity",
       "decimals": 2,
       "price": 25187.15,
-      "previousClose": 25028.963,
-      "change": 158.187,
-      "changePercent": 0.632,
+      "previousClose": 25029.0,
+      "change": 158.15,
+      "changePercent": 0.6319,
       "tone": "up",
       "direction": "상승",
       "series": [
@@ -3284,16 +3612,16 @@
   ],
   "headlines": [
     {
+      "title": "1억 수익이 9100만원 손실로…2026년 롤러코스터 탄 한국 개미의 비극",
+      "source": "주간조선",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94cWszS0N2UFktNmFoMWZoWUFOeU1SNHgzU1dBM1I5ZmpoRUVaV083MVBJR19DN0tPNVczSzdjY3NlY25BRmFPVEo0cVZMTnJRTEJoMEZZdGRHT0RxbFdEY0R4OXdUaW9KT1k4?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 16:05:09 GMT"
+    },
+    {
       "title": "[2026 증시 결산] ① 산 높고 골도 깊었다…천당·지옥 오간 코스피",
       "source": "연합뉴스",
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VYy16TWFMMTdqczFMejVaN0plWVpZYkZsSzlVMGdGODVfRW5IRE1nNHUtTmpNVkFoVDdGbENtdFlpV1BzZEpTTWZEVk1odWJNTnlSZ1dWcEJZLW_SAWBBVV95cUxOUGtLSGJMLWVWYmRVZzNfMjZmS0poTkJCdnp0X2lRLS1RYS1qZlprcTlySzQ5MUdYb044emNPTGlsbWFCUExJREJILUtTNDdMaEtPYzhfa3VCdVQ5XzJWMEc?oc=5",
       "publishedAt": "Sat, 26 Dec 2026 22:02:02 GMT"
-    },
-    {
-      "title": "[동여의도 위클리] 삼전發 역대급 배당락 … 연말 증시 최대 변수로",
-      "source": "매일경제 마켓",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LYTJKbXJpRjRpWnpmR3BCZzE4amRIeGlBZnJKcXdqQ1Rhd0s2TVNtMVMwdzRabC1RcnBjQmR2NUtNM283YkEtZFlaLWNTYl9rM2c?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 07:41:47 GMT"
     },
     {
       "title": "“세계서 가장 뜨거웠던 증시”…FT·닛케이, 2026년 한국 증시 ‘롤러코스터’ 조명",
@@ -3302,10 +3630,16 @@
       "publishedAt": "Sat, 26 Dec 2026 23:18:46 GMT"
     },
     {
-      "title": "\"1억 벌었는데 9100만원 잃었다\"…외신도 놀란 '한국인 좌절' 증시 롤러코스터",
-      "source": "아시아경제",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TcTEwYmNxak9Tbk9ieE1TWVlsSnpLT0JpQVFyVE1IWmluQ2wzbEYwenRNaFd5WUNCZDZzUUE5eHpwMHVWbWxzVmduRDJWSGlRM0QtZ2VTSEtwNDZ4dHhDUA?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 09:22:48 GMT"
+      "title": "“집 담보로 1억2000만 원 넣었다 반토막”… FT가 본 ‘한국 증시 광풍’",
+      "source": "문화일보",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JQmd0TFMzMmVfdUxPMVRDZkxRSDhzYk1BTFQ3NEktSDlmNjFSamxwR3Q2TW1RNmJuTGRHNVBCZS1SN0RIcnpreUJ0Q1htN3hQ?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 05:24:54 GMT"
+    },
+    {
+      "title": "[2027 신년기획] 밸류업·稅혜택이 日증시 7배 키웠다",
+      "source": "매일경제",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XbVhEUUtkN3laYVZfOUZPV1hsVXdNODE0ZzI2VkpPR1p3SmNuY1JLWFVyVmppeUVRMUZHSmwtUEpCanFjNmRHM0N5S0V1NjYxZVk5dg?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 08:19:21 GMT"
     },
     {
       "title": "배당락 이후 돈 흐름 바뀐다…연말 증시 흔드는 큰손들 [주간전망]",
@@ -3314,22 +3648,16 @@
       "publishedAt": "Sun, 27 Dec 2026 00:00:02 GMT"
     },
     {
-      "title": "“집 담보로 1억2000만 원 넣었다 반토막”… FT가 본 ‘한국 증시 광풍’",
-      "source": "문화일보",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JQmd0TFMzMmVfdUxPMVRDZkxRSDhzYk1BTFQ3NEktSDlmNjFSamxwR3Q2TW1RNmJuTGRHNVBCZS1SN0RIcnpreUJ0Q1htN3hQ?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 05:24:54 GMT"
+      "title": "\"1억 벌었는데 9100만원 잃었다\"…외신도 놀란 '한국인 좌절' 증시 롤러코스터",
+      "source": "아시아경제",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TcTEwYmNxak9Tbk9ieE1TWVlsSnpLT0JpQVFyVE1IWmluQ2wzbEYwenRNaFd5WUNCZDZzUUE5eHpwMHVWbWxzVmduRDJWSGlRM0QtZ2VTSEtwNDZ4dHhDUA?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 06:47:00 GMT"
     },
     {
-      "title": "[주간증시전망] 5200선 되찾은 코스피···배당락·美中 반도체 갈등 '변수'",
-      "source": "서울파이낸스",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9fRFdmeS1qcjBhaGlaT1ZFZ0VKZkxncE54Umw3dDZKcVh4OVQ0cWpRQmx5dy1jMDR1a2NJTFA2Yk45U0M4WHRWdnhYRU1NRklsZUN1bzFjRmtRQUpCN21OZ1VJWUlMQjE4cUE?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "5500이 최고라더니 9100까지 갔다…증권사들, 내년 코스피 9000 믿어도 될까",
-      "source": "데일리25",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1sYWdpenEwZEY4RFk1djVmRXNmVkF1VXJpV0hRX1lBZHlEWVotMmd6RDFlM1k3UV82bU5iRXhlaHNUYVRtckgxZ2JIb0x6UTdhdmxjQ2NlYjNuRVJpekZvVmRhMU45ZGhSYlNReURR?oc=5",
-      "publishedAt": "Sun, 27 Dec 2026 07:00:07 GMT"
+      "title": "1억 넘게 불어난 계좌가 ‘-9100만원’…외신이 조명한 한국 개미들",
+      "source": "이데일리",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcXZQanRsLWNSTUlQNXVNa2ZRb0ozVWpsZHU0UFhaT1pRVkVRY19GQUJLRmllR0lLd21PUHdGSmFvYUJSQ0d0cm5FbUhiY25CMkNES0xvcG1iUmZkazJwSWVkTVYtVFYyeTR6T08ybGcyb3BCVDVsUVVnQ0Mydlk5bA?oc=5",
+      "publishedAt": "Sun, 27 Dec 2026 08:45:49 GMT"
     }
   ],
   "summary": {
@@ -3352,13 +3680,13 @@
     ],
     "leaders": [
       {
-        "label": "DOW",
-        "changePercent": 0.8635,
+        "label": "Bitcoin",
+        "changePercent": 1.1557,
         "direction": "상승"
       },
       {
-        "label": "Bitcoin",
-        "changePercent": 0.7267,
+        "label": "DOW",
+        "changePercent": 0.8635,
         "direction": "상승"
       },
       {
